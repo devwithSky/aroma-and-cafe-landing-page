@@ -21,3 +21,24 @@ filterButtons.forEach(button => {
     });
   });
 });
+
+
+
+  // Seleccionamos la barra de búsqueda y las tarjetas de productos
+  const searchInput = document.querySelector('input[type="text"]') || document.querySelector('.search-bar') || document.querySelector('input');
+  const productCards = document.querySelectorAll('.card, .product-card, [class*="card"]'); 
+
+  if (searchInput) {
+    searchInput.addEventListener('input', (e) => {
+      const searchTerm = e.target.value.toLowerCase().trim();
+
+      productCards.forEach(card => {
+        const text = card.textContent.toLowerCase();
+        if (text.includes(searchTerm)) {
+          card.style.display = ''; // Muestra el producto
+        } else {
+          card.style.display = 'none'; // Oculta si no coincide
+        }
+      });
+    });
+  }
