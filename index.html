@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aroma & Café — Menú</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Encabezado -->
+    <header class="header">
+      <h1>☕ Aroma & Café</h1>
+      <p class="texto-p texto-debajo-del-titulo">
+        Disfruta de nuestros cafés artesanales y repostería fresca
+      </p>
+
+      <!-- Barra de Búsqueda -->
+      <div class="search-container">
+        <input
+          type="text"
+          id="menu-search"
+          placeholder="Buscar café, postre o bebida..."
+        />
+      </div>
+    </header>
+
+    <!-- Filtros por Categoría -->
+
+    <!-- Ejemplo de tarjeta con insignia (Badges) -->
+    <div class="menu-card" data-category="coffee">
+      <div class="card-header">
+        <h3>Espresso Doble <span class="badge"> Popular</span></h3>
+        <span class="price">$3.50</span>
+      </div>
+      <p>Café concentrado con cuerpo intenso y capa cremosa superior.</p>
+    </div>
+
+    <div class="menu-card" data-category="bakery">
+      <div class="card-header">
+        <h3>Croissant de Mantequilla <span class="badge new">Nuevo</span></h3>
+        <span class="price">$3.00</span>
+      </div>
+      <p>Hojaldre tradicional crujiente horneado diariamente.</p>
+    </div>
+
+    <div class="category-filter">
+      <button class="filter-btn active" data-category="all">Todos</button>
+      <button class="filter-btn" data-category="coffee">Cafés</button>
+      <button class="filter-btn" data-category="bakery">Repostería</button>
+      <button class="filter-btn" data-category="cold">Bebidas Frías</button>
+    </div>
+
+    <!-- Contenedor del Menú -->
+    <main class="menu-container">
+      <!-- Producto 1 -->
+      <div class="menu-card" data-category="coffee">
+        <div class="card-header">
+          <h3>Espresso Doble</h3>
+          <span class="price">$3.50</span>
+        </div>
+        <p class="texto-p">
+          Café concentrado con cuerpo intenso y capa cremosa superior.
+        </p>
+      </div>
+
+      <!-- Producto 2 -->
+      <div class="menu-card" data-category="coffee">
+        <div class="card-header">
+          <h3>Cappuccino</h3>
+          <span class="price">$4.25</span>
+        </div>
+        <p class="texto-p">
+          Espresso con leche vaporizada y una capa densa de espuma.
+        </p>
+      </div>
+
+      <!-- Producto 3 -->
+      <div class="menu-card" data-category="bakery">
+        <div class="card-header">
+          <h3>Croissant de Mantequilla</h3>
+          <span class="price">$3.00</span>
+        </div>
+        <p class="texto-p">
+          Hojaldre tradicional crujiente horneado diariamente.
+        </p>
+      </div>
+
+      <!-- Producto 4 -->
+      <div class="menu-card" data-category="cold">
+        <div class="card-header">
+          <h3>Iced Latte Vanilla</h3>
+          <span class="price">$4.75</span>
+        </div>
+        <p class="texto-p">
+          Espresso frío con leche fresca, hielo y extracto de vainilla.
+        </p>
+      </div>
+
+      <!-- ================= NUEVA REPOSTERÍA (para completar 2) ================= -->
+      <div class="menu-card" data-category="bakery">
+        <div class="card-header">
+          <h3>Muffin de Arándanos</h3>
+          <span class="price">$3.25</span>
+        </div>
+        <p class="texto-p">
+          Bizcocho esponjoso relleno de arándanos frescos y topping crujiente.
+        </p>
+      </div>
+
+      <!-- ================= NUEVA BEBIDA FRÍA (para completar 2) ================= -->
+      <div class="menu-card" data-category="cold">
+        <div class="card-header">
+          <h3>Cold Brew Clásico</h3>
+          <span class="price">$4.50</span>
+        </div>
+        <p class="texto-p">
+          Café reposado en frío durante 12 horas, suave, refrescante y bajo en
+          acidez.
+        </p>
+      </div>
+    </main>
+
+    <!-- Sección de Cafés Más Vendidos -->
+    <section class="bestsellers-section">
+      <h2 class="section-title">🔥 Nuestros Cafés Más Vendidos</h2>
+      <p class="section-subtitle">
+        Los favoritos de nuestros clientes, preparados con granos seleccionados.
+      </p>
+
+      <div class="bestsellers-grid">
+        <!-- Foto 1 -->
+        <div class="bestseller-card">
+          <img src="foto1.jpg" alt="Espresso Intenso" />
+          <div class="bestseller-info">
+            <h4 class="texto-h4">Espresso Intenso</h4>
+            <span>$3.50</span>
+          </div>
+        </div>
+
+        <!-- Foto 2 -->
+        <div class="bestseller-card">
+          <img src="foto2.jpg" alt="Cappuccino Especial" />
+          <div class="bestseller-info">
+            <h4 class="texto-h4">Cappuccino Especial</h4>
+            <span>$4.25</span>
+          </div>
+        </div>
+
+        <!-- Foto 3 -->
+        <div class="bestseller-card">
+          <img src="foto3.jpg" alt="Caramel Macchiato" />
+          <div class="bestseller-info">
+            <h4 class="texto-h4">Caramel Macchiato</h4>
+            <span>$4.85</span>
+          </div>
+        </div>
+
+        <!-- Foto 4 -->
+        <div class="bestseller-card">
+          <img src="foto4.jpg" alt="Iced Vanilla Latte" />
+          <div class="bestseller-info">
+            <h4 class="texto-h4">Iced Vanilla Latte</h4>
+            <span>$4.75</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+  <!-- Sección de Postres Más Vendidos -->
+    <section class="bestsellers-section">
+      <h2 class="section-title">🔥 Nuestros Postres Más Vendidos</h2>
+      <p class="section-subtitle">
+        Los favoritos de nuestros clientes, preparados con ingredientes seleccionados.
+      </p>
+
+      <div class="bestsellers-grid">
+        <!-- Foto 1 -->
+        <div class="bestseller-card">
+          <img src="foto5.jpg" alt="Muffin de Arándanos" />
+          <div class="bestseller-info">
+            <h4 class="texto-h4">Muffin de Arándanos</h4>
+            <span>$3.50</span>
+          </div>
+        </div>
+
+        <!-- Foto 2 -->
+        <div class="bestseller-card">
+          <img src="foto6.jpg" alt="Cheesecake de fresas" />
+          <div class="bestseller-info">
+            <h4 class="texto-h4">Cheesecake de Fresas</h4>
+            <span>$4.25</span>
+          </div>
+        </div>
+
+        <!-- Foto 3 -->
+        <div class="bestseller-card">
+          <img src="foto7.jpg" alt="Croissant de Mantequilla" />
+          <div class="bestseller-info">
+            <h4 class="texto-h4">Croissant de Mantequilla</h4>
+            <span>$4.85</span>
+          </div>
+        </div>
+
+        <!-- Foto 4 -->
+        <div class="bestseller-card">
+          <img src="foto8.jpg" alt=" Pink Cupcake Especial" />
+          <div class="bestseller-info">
+            <h4 class="texto-h4"> Pink Cupcake Especial</h4>
+            <span>$4.75</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <h3>☕ Aroma & Café</h3>
+      <p>Disfruta de nuestros cafés artesanales y repostería fresca todos los días.</p>
+    </div>
+
+    <div class="footer-info">
+      <h4>Horario & Ubicación</h4>
+      <p>📍 Santo Domingo, R.D.</p>
+      <p>⏰ Lun - Sáb: 7:00 AM - 9:00 PM</p>
+    </div>
+
+    <div class="footer-credits">
+      <p>&copy; 2026 Aroma & Café. Todos los derechos reservados.</p>
+      <p class="dev-credit">Diseñado y desarrollado por <span>Sky G.</span> ✨</p>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+  </body>
+</html>
